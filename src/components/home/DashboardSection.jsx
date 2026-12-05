@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useRef, useState, useCallback } from "react";
 import { motion, useInView } from "framer-motion";
@@ -300,7 +300,7 @@ function ServicesSection() {
       className="bg-[#F8F9FC] px-6 py-20"
       aria-labelledby="services-heading"
     >
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto w-full max-w-7xl">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -365,7 +365,7 @@ function DashboardSection() {
       className="border-t border-[#E4E9F0] bg-white px-6 py-20"
       aria-labelledby="dashboard-heading"
     >
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto w-full max-w-7xl">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}

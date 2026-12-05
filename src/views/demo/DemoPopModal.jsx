@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { submitSchoolInquiry } from '../../lib/api/schoolInquiries';
 
 export default function DemoPopModal({ isOpen, onClose }) {
   const [form, setForm] = useState({ name: '', email: '', phone: '' });
@@ -23,24 +24,11 @@ export default function DemoPopModal({ isOpen, onClose }) {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!form.name || !form.email || !form.phone) {
-      setError('Please fill in Name, Email, and Phone.');
-      return;
-    }
     setLoading(true);
     setError('');
 
     try {
-      const res = await fetch('https://fcadmin.fctesting.shop/admin/create', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: form.name,
-          email: form.email,
-          phone: form.phone,
-        }),
-      });
-      if (!res.ok) throw new Error(`Server error: ${res.status}`);
+      await submitSchoolInquiry(form);
       setSubmitted(true);
     } catch (err) {
       setError(err.message || 'Something went wrong.');
