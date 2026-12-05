@@ -112,19 +112,19 @@ export default function StickyWhatsapp() {
     clearTimers();
 
     // Message 0 — immediate
-    setVisibleMsgs([0]);
+    setVisibleMsgs([{ id: 0, time: nowTime() }]);
 
     // Message 1
     sched(() => setShowTyping(true), 600);
-    sched(() => { setShowTyping(false); setVisibleMsgs((p) => [...p, 1]); }, 1800);
+    sched(() => { setShowTyping(false); setVisibleMsgs((p) => [...p, { id: 1, time: nowTime() }]); }, 1800);
 
     // Message 2
     sched(() => setShowTyping(true), 2400);
-    sched(() => { setShowTyping(false); setVisibleMsgs((p) => [...p, 2]); }, 3600);
+    sched(() => { setShowTyping(false); setVisibleMsgs((p) => [...p, { id: 2, time: nowTime() }]); }, 3600);
 
     // Message 3
     sched(() => setShowTyping(true), 4200);
-    sched(() => { setShowTyping(false); setVisibleMsgs((p) => [...p, 3]); }, 5400);
+    sched(() => { setShowTyping(false); setVisibleMsgs((p) => [...p, { id: 3, time: nowTime() }]); }, 5400);
   };
 
   const openPopup = () => {
@@ -252,9 +252,9 @@ export default function StickyWhatsapp() {
             minHeight: 160,
           }}
         >
-          {visibleMsgs.map((idx) => (
+          {visibleMsgs.map(({ id, time }) => (
             <div
-              key={idx}
+              key={id}
               className="cs-msg-enter"
               style={{
                 background: "#fff",
@@ -264,9 +264,9 @@ export default function StickyWhatsapp() {
                 alignSelf: "flex-start",
               }}
             >
-              <BubbleText text={CHAT_MESSAGES[idx]} />
+              <BubbleText text={CHAT_MESSAGES[id]} />
               <p style={{ fontSize: 10, color: "#aaa", textAlign: "right", margin: "3px 0 0" }}>
-                {nowTime()}
+                {time}
               </p>
             </div>
           ))}

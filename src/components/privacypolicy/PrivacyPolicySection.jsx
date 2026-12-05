@@ -189,7 +189,7 @@ function PrivacyPolicySection() {
       {/* ─── JSON-LD STRUCTURED DATA ────────────────────────────────────── */}
       <PrivacyPolicySchema />
 
-      <main 
+      <div
         className="w-full max-w-4xl mx-auto px-4 py-8 md:py-12"
         aria-labelledby="privacy-policy-heading"
       >
@@ -215,7 +215,7 @@ function PrivacyPolicySection() {
         
         {/* Last Updated */}
         <div className="mt-8 pt-4 border-t border-gray-200 text-sm text-gray-400">
-          <p>Last updated: {new Date().toLocaleDateString('en-IN', {
+          <p suppressHydrationWarning>Last updated: {new Date().toLocaleDateString('en-IN', {
             year: 'numeric',
             month: 'long',
             day: 'numeric'
@@ -226,7 +226,7 @@ function PrivacyPolicySection() {
             </p>
           )}
         </div>
-      </main>
+      </div>
     </>
   )
 }

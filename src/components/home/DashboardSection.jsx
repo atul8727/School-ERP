@@ -431,9 +431,9 @@ function DashboardSection() {
 // ─── DEFAULT EXPORT ──────────────────────────────────────────────
 export default function ConnectSkoolSections() {
   return (
-    <main className="font-sans" style={{ background: T.bg }}>
+    <div className="font-sans" style={{ background: T.bg }}>
       <ServicesSection />
       <DashboardSection />
-    </main>
+    </div>
   );
 }

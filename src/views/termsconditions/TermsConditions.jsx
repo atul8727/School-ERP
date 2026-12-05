@@ -94,14 +94,14 @@ function TermsConditions() {
       {/* ─── JSON-LD STRUCTURED DATA ────────────────────────────────────── */}
       <TermsConditionsSchema />
 
-      <main 
+      <div
         className="my-5"
         aria-labelledby="terms-heading"
       >
         <Suspense fallback={<SectionLoader />}>
           <TermsConditionsSection />
         </Suspense>
-      </main>
+      </div>
     </>
   )
 }

@@ -44,7 +44,7 @@ const defaultSolutions = [
     id: 2,
     title: 'Automated digital attendance system',
     description: 'Biometric and QR-code based attendance with instant alerts and auto-generated reports.',
-    image: '/assets/connect_skool6.avif',
+    image: '/assets/connect_skool_6.avif',
   },
   {
     id: 3,

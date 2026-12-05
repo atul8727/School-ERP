@@ -94,14 +94,14 @@ function PrivacyPolicy() {
       {/* ─── JSON-LD STRUCTURED DATA ────────────────────────────────────── */}
       <PrivacyPolicySchema />
 
-      <main 
+      <div
         className="my-5"
         aria-labelledby="privacy-policy-heading"
       >
         <Suspense fallback={<SectionLoader />}>
           <PrivacyPolicySection />
         </Suspense>
-      </main>
+      </div>
     </>
   )
 }

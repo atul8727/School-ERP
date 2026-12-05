@@ -1,4 +1,4 @@
-git/**
+/**
  * Submit a school demo inquiry to the backend via the same-origin API route.
  *
  * @param {{ name: string, email: string, phone: string }} payload
