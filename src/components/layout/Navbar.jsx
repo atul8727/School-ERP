@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -26,7 +26,7 @@ export default function Navbar() {
       className="fixed inset-x-0 top-0 z-50 bg-white border-b border-gray-100
                        shadow-[0_1px_12px_rgba(0,0,0,0.05)] backdrop-blur-md"
     >
-      <div className="max-w-[1280px] mx-auto px-8">
+      <div className="w-full max-w-7xl mx-auto px-6">
         {/* ── Main row ── */}
         <div className="flex h-20 items-center justify-between">
           {/* LEFT — Logo */}

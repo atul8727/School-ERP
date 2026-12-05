@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { motion } from 'framer-motion'
 import { useState, useCallback } from 'react'
@@ -395,7 +395,7 @@ export default function ModulesSection() {
 
         {/* ── Section 1: School Levels ── */}
         <section className="py-20 px-6" aria-labelledby="school-levels-heading">
-          <div className="max-w-6xl mx-auto">
+          <div className="w-full max-w-7xl mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -448,7 +448,7 @@ export default function ModulesSection() {
           <div className="absolute -bottom-20 -left-20 w-64 h-64 rounded-full opacity-[0.05]"
             style={{ background: '#F0970A' }} aria-hidden="true" />
 
-          <div className="max-w-6xl mx-auto relative z-10">
+          <div className="w-full max-w-7xl mx-auto relative z-10">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}

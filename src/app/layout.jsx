@@ -86,7 +86,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN">
+    <html lang="en-IN" suppressHydrationWarning>
       <head>
         {/* ─── SINGLE COMPLETE SOFTWAREAPPLICATION SCHEMA ────────────── */}
         <script
@@ -222,7 +222,7 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className="min-h-screen bg-white antialiased">
+      <body className="min-h-screen bg-white antialiased" suppressHydrationWarning>
         <Navbar />
         <main className="pt-20" id="main-content">
           {children}

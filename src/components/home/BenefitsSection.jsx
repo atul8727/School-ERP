@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
@@ -147,7 +147,7 @@ export default function BenefitsSection() {
       className="section-gap bg-[#F8F9FC] py-16 md:py-24"
       aria-labelledby="benefits-heading"
     >
-      <div className="container-shell mx-auto max-w-7xl px-4 md:px-6">
+      <div className="mx-auto w-full max-w-7xl px-6">
         
         {/* Heading */}
         <motion.div

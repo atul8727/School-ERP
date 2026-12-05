@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { motion } from 'framer-motion';
 
@@ -32,7 +32,7 @@ export default function TrustedSection() {
       className="pb-8 md:pb-14"
       aria-labelledby="trusted-schools-heading"
     >
-      <div className="container-shell">
+      <div className="mx-auto w-full max-w-7xl px-6">
         <motion.div
           className="glass-card py-8 px-6"
           variants={containerVariants}
