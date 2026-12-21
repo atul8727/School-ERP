@@ -240,7 +240,7 @@ const Footer = () => {
       style={{ backgroundColor: "#1E4E6D" }}
     >
       {/* ── Main content ── */}
-      <div className="relative z-20 max-w-7xl mx-auto px-6 md:px-10 lg:px-14 pt-14 pb-8">
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-6 pt-14 pb-8">
 
         {/* ── Grid ── */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-14 pb-10">

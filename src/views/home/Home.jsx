@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { Suspense, lazy, useEffect, useState } from 'react'
 import HeroSection from '../../components/home/HeroSection'
@@ -23,8 +23,8 @@ const PricingSection = lazy(() =>
 // ─── LOADING FALLBACK ─────────────────────────────────────────────────
 function SectionLoader() {
   return (
-    <div className="w-full py-16 px-4">
-      <div className="mx-auto max-w-7xl">
+    <div className="w-full py-16 px-6">
+      <div className="mx-auto w-full max-w-7xl">
         <div className="h-96 animate-pulse rounded-2xl bg-gray-100" />
       </div>
     </div>

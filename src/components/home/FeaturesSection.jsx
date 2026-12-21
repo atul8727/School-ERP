@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -175,10 +175,10 @@ export default function FeaturesSection() {
 
   return (
     <section 
-      className="bg-gradient-to-b from-[#F8F9FC] to-[#EEF2F7] py-20 px-8"
+      className="bg-gradient-to-b from-[#F8F9FC] to-[#EEF2F7] py-20 px-6"
       aria-labelledby="features-heading"
     >
-      <div className="max-w-7xl mx-auto">
+      <div className="w-full max-w-7xl mx-auto">
         {/* Header */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }} 

@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { useState, useCallback, useEffect } from 'react'
 import { motion } from 'framer-motion'
@@ -52,12 +52,12 @@ function CTASection() {
 
       {/* Page Wrapper: BG #F8F9FC */}
       <section 
-        className="w-full py-24 px-4 bg-[#F8F9FC]"
+        className="w-full py-24 px-6 bg-[#F8F9FC]"
         aria-labelledby="cta-heading"
         suppressHydrationWarning
       >
         {/* Max Width Container */}
-        <div className="max-w-7xl mx-auto">
+        <div className="w-full max-w-7xl mx-auto">
           
           {/* Main Card - Centered Content & Glassmorphism */}
           <motion.div

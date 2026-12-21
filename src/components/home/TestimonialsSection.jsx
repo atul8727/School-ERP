@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import React, { useState, useCallback, useEffect } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
@@ -314,17 +314,16 @@ export default function TestimonialsSection() {
   return (
     <section
       style={{ backgroundColor: C.pageBg, minHeight: "100vh" }}
-      className="w-full flex items-center justify-center py-20 px-4"
+      className="w-full flex items-center justify-center py-20 px-6"
       aria-labelledby="testimonials-heading"
     >
       {/* Dark section → #1E4E6D */}
       <div
+        className="mx-auto w-full max-w-7xl"
         style={{
           backgroundColor: C.sectionDark,
           borderRadius: 24,
           padding: "60px 24px 48px",
-          width: "100%",
-          maxWidth: 1080,
         }}
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}

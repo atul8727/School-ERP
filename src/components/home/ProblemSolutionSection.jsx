@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -44,7 +44,7 @@ const defaultSolutions = [
     id: 2,
     title: 'Automated digital attendance system',
     description: 'Biometric and QR-code based attendance with instant alerts and auto-generated reports.',
-    image: '/assets/connect_skool6.avif',
+    image: '/assets/connect_skool_6.avif',
   },
   {
     id: 3,
@@ -134,9 +134,9 @@ export function ProblemSolutionSection({
   };
 
   return (
-    <section className="w-full py-16 md:py-4 px-4" style={{ backgroundColor: '#F8F9FC' }}>
+    <section className="w-full py-16 md:py-4 px-6" style={{ backgroundColor: '#F8F9FC' }}>
       {/* Full width container with white background */}
-      <div className="w-full max-w-[1400px] mx-auto">
+      <div className="w-full max-w-7xl mx-auto">
         {/* Outer Header Section - Text in #1D3146 color */}
         <div className="text-center  md:mb-10">
           
@@ -152,7 +152,7 @@ export function ProblemSolutionSection({
         </div>
 
         {/* Main Card with #1E4E6D background */}
-        <div className="w-full rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl" style={{ backgroundColor: '#1E4E6D' }}>
+        <div className="relative w-full rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl" style={{ backgroundColor: '#1E4E6D' }}>
           {/* Decorative elements */}
           <div className="absolute top-0 right-0 w-80 h-80 bg-white/5 rounded-full blur-3xl pointer-events-none" />
           <div className="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full blur-3xl pointer-events-none" />

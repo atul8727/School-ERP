@@ -621,7 +621,7 @@ export default function ConnectSkoolModules() {
             </aside>
 
             {/* RIGHT CONTENT */}
-            <main 
+            <div 
               ref={contentRef} 
               className="flex-1 overflow-y-auto h-[calc(100vh-120px)] pr-2" 
               style={{ scrollBehavior: 'smooth' }}
@@ -632,7 +632,7 @@ export default function ConnectSkoolModules() {
                   <ModuleSection key={mod.id} mod={mod} isActive={activeId === mod.id} />
                 ))}
               </div>
-            </main>
+            </div>
           </div>
         </div>
       </div>
