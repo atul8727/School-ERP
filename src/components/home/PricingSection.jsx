@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { motion } from 'framer-motion'
 import Link from 'next/link'
@@ -57,7 +57,7 @@ const plans = [
     popular: false,
     slug: 'enterprise',
     ctaText: 'Contact Sales',
-    ctaLink: '/contact'
+    ctaLink: '/demo'
   },
 ]
 
@@ -298,26 +298,6 @@ export default function PricingSection() {
             <p className="text-sm text-slate-500">
               All plans include a 14-day free trial. No credit card required.
             </p>
-          </motion.div>
-
-          {/* FAQ Link - Only if /faq exists */}
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.4 }}
-            className="mt-6 text-center"
-          >
-            <Link
-              href="/faq"
-              className="inline-flex items-center gap-2 text-sm text-[#1E4E6D] hover:text-[#F0970A] transition-colors duration-200"
-              aria-label="View frequently asked questions about pricing"
-            >
-              Have questions? View our FAQ
-              <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-              </svg>
-            </Link>
           </motion.div>
 
           {/* Book Demo CTA */}

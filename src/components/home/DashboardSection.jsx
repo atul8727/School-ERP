@@ -186,7 +186,7 @@ function ServiceCard({ service, index }) {
         {service.desc}
       </p>
 
-      {/* Tag + Link */}
+      {/* Tag */}
       <div className="flex items-center justify-between">
         <span
           className="rounded-full px-3 py-1 text-[11.5px] font-semibold transition-colors duration-200"
@@ -197,15 +197,6 @@ function ServiceCard({ service, index }) {
         >
           {service.tag}
         </span>
-        <Link
-          href={`/services/${service.slug}`}
-          className="inline-flex items-center gap-1 text-sm font-medium transition-all duration-200 hover:translate-x-1"
-          style={{ color: hovered ? T.orange : T.muted }}
-          aria-label={`Learn more about ${service.title}`}
-        >
-          Learn More
-          <ArrowRight size={16} aria-hidden="true" />
-        </Link>
       </div>
     </motion.div>
   );
@@ -327,23 +318,6 @@ function ServicesSection() {
             <ServiceCard key={s.id} service={s} index={i} />
           ))}
         </div>
-
-        {/* CTA Button */}
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.4 }}
-          className="mt-12 text-center"
-        >
-          <Link
-            href="/services"
-            className="inline-flex items-center gap-2 rounded-full bg-[#F0970A] px-8 py-3.5 text-[14px] font-bold text-white shadow-lg shadow-[#F0970A]/30 transition-all duration-300 hover:scale-105 hover:bg-[#d87f05] focus:outline-none focus:ring-2 focus:ring-[#F0970A] focus:ring-offset-2"
-            aria-label="View all school management services"
-          >
-            Explore All Services <ArrowRight size={18} aria-hidden="true" />
-          </Link>
-        </motion.div>
       </div>
     </section>
   );

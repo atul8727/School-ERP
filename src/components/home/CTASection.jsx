@@ -5,6 +5,7 @@ import { motion } from 'framer-motion'
 import { FaWhatsapp } from 'react-icons/fa'
 import { HiOutlineCalendar } from 'react-icons/hi2'
 import dynamic from 'next/dynamic'
+import { WHATSAPP_URL } from '../../lib/seo/config'
 
 // ─── LAZY LOAD MODAL ──────────────────────────────────────────────────────────
 // Move DemoPopModal to lazy loading to prevent hydration issues
@@ -17,7 +18,7 @@ const DemoPopModal = dynamic(
 )
 
 // ─── CONFIGURATION ────────────────────────────────────────────────────────────
-const WHATSAPP_LINK = "https://api.whatsapp.com/send/?phone=91923678866&text=Hi+ConnectSkool%2C+I+want+to+know+more+about+your+School+ERP&type=phone_number&app_absent=0"
+const WHATSAPP_LINK = WHATSAPP_URL
 
 // ─── TRUST BADGES ────────────────────────────────────────────────────────────
 const trustBadges = [
