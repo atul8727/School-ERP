@@ -1,10 +1,5 @@
 import { NextResponse } from 'next/server';
-
-const API_BASE_URL = (
-  process.env.API_BASE_URL ||
-  process.env.NEXT_PUBLIC_API_BASE_URL ||
-  'https://fcadmin.fctesting.space'
-).replace(/\/+$/, '');
+import { API_ENDPOINTS } from '../../../lib/api/config';
 
 export async function POST(request) {
   let payload;
@@ -29,7 +24,7 @@ export async function POST(request) {
   }
 
   try {
-    const upstreamRes = await fetch(`${API_BASE_URL}/api/school-inquiries`, {
+    const upstreamRes = await fetch(API_ENDPOINTS.schoolInquiries, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

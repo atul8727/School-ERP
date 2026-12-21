@@ -53,7 +53,7 @@ const MODULES = [
     title: "Student Hub",
     desc: "Access profiles, attendance records, exam results, and learning resources.",
     icon: GraduationCap,
-    href: "https://student-dashborad-sand.vercel.app/login",
+    href: "https://student-dashborad-eight.vercel.app/login",
   },
 ];
 

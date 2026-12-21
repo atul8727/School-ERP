@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { API_ENDPOINTS } from '../../lib/api/config'
 
 function TermsConditionsSection() {
   const [htmlContent, setHtmlContent] = useState('')
@@ -14,7 +15,7 @@ function TermsConditionsSection() {
         setError(null)
 
         const response = await fetch(
-          'https://university.fctesting.shop/api/cms/getAllCmsPages',
+          API_ENDPOINTS.cmsPage('terms_conditions'),
           {
             method: 'GET',
             headers: {
@@ -29,12 +30,12 @@ function TermsConditionsSection() {
 
         const data = await response.json()
 
-        if (data.success && data.data?.pages) {
-          const termsPage = data.data.pages.find(
-            (page) => page.page_type === 'terms_conditions'
-          )
+        if (data.success && data.data) {
+          const termsPage = data.data.page_type === 'terms_conditions'
+            ? data.data
+            : data.data.pages?.find((page) => page.page_type === 'terms_conditions')
 
-          if (termsPage) {
+          if (termsPage && typeof termsPage.content === 'string') {
             setHtmlContent(termsPage.content)
           } else {
             throw new Error('Terms & Conditions page not found')

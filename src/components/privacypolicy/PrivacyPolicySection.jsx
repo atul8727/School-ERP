@@ -1,9 +1,10 @@
 'use client'
 
 import { useEffect, useState, useCallback } from 'react'
+import { API_ENDPOINTS } from '../../lib/api/config'
 
 // ─── API CONFIGURATION ──────────────────────────────────────────────────────
-const API_URL = 'https://university.fctesting.shop/api/cms/getAllCmsPages';
+const API_URL = API_ENDPOINTS.cmsPage('privacy_policy');
 const CACHE_KEY = 'privacyPolicyContent';
 const CACHE_DURATION = 3600000; // 1 hour in milliseconds
 
@@ -119,13 +120,13 @@ function PrivacyPolicySection() {
 
       const data = await response.json()
 
-      if (data.success && data.data?.pages) {
-        const privacyPage = data.data.pages.find(
-          (page) => page.page_type === 'privacy_policy'
-        )
+      if (data.success && data.data) {
+        const privacyPage = data.data.page_type === 'privacy_policy'
+          ? data.data
+          : data.data.pages?.find((page) => page.page_type === 'privacy_policy')
 
-        if (privacyPage) {
-          const content = privacyPage.content || ''
+        if (privacyPage && typeof privacyPage.content === 'string') {
+          const content = privacyPage.content
           setHtmlContent(content)
           
           // Cache the content
