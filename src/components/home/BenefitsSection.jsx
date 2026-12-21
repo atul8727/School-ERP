@@ -123,18 +123,6 @@ function BenefitCard({ benefit, index }) {
         >
           {benefit.desc}
         </p>
-        
-        {/* Internal Link */}
-        <Link
-          href={`/benefits/${benefit.slug}`}
-          className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-[#F0970A] opacity-0 transition-all duration-300 group-hover:opacity-100 hover:gap-2"
-          aria-label={`Learn more about ${benefit.title}`}
-        >
-          Learn More
-          <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-          </svg>
-        </Link>
       </div>
     </motion.div>
   )

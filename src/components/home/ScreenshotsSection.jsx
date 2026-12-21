@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { motion } from 'framer-motion'
 import Image from 'next/image'
@@ -75,15 +75,6 @@ function ScreenshotCard({ shot, index }) {
           </h3>
           <p className="text-xs text-slate-500">{shot.seoDesc.slice(0, 60)}...</p>
         </div>
-        <Link
-          href={`/features/${shot.slug}`}
-          className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-orange-50 text-orange-500 transition-all duration-300 hover:bg-orange-500 hover:text-white group-hover:scale-110"
-          aria-label={`View ${shot.title} feature details`}
-        >
-          <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-          </svg>
-        </Link>
       </figcaption>
     </motion.figure>
   )

@@ -3,8 +3,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
-import Link from 'next/link';
-import { HiArrowUpRight } from 'react-icons/hi2';
 
 // ─── DATA ─────────────────────────────────────────────────────────────────────
 const roles = [
@@ -284,21 +282,6 @@ export default function RoleBasedPortal() {
                   >
                     {role.description}
                   </p>
-
-                  <div className="pt-2">
-                    <Link
-                      href={role.ctaLink}
-                      className="inline-flex items-center gap-2.5 px-8 py-4 text-[12px] font-extrabold uppercase tracking-widest text-white transition-all hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-[#F0A80A] focus:ring-offset-2 focus:ring-offset-[#1E4E6D]"
-                      style={{
-                        background: 'linear-gradient(135deg, #F0A80A, #d4900a)',
-                        boxShadow: '0 8px 28px rgba(240,168,10,0.38)',
-                      }}
-                      aria-label={`Explore ${role.label} portal`}
-                    >
-                      Explore {role.label.replace('For ', '')} Portal
-                      <HiArrowUpRight size={15} aria-hidden="true" />
-                    </Link>
-                  </div>
                 </motion.div>
               </AnimatePresence>
             </div>

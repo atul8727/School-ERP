@@ -209,19 +209,6 @@ function SchoolCard({ item, index }) {
         <p className="text-[12.5px] text-[#7A8896] leading-relaxed" itemProp="description">
           {item.desc}
         </p>
-
-        <Link
-          href={`/solutions/${item.label.toLowerCase().replace(/\s+/g, '-')}`}
-          className="mt-3 px-6 py-2.5 rounded-full text-[12px] font-bold transition-all duration-250 focus:outline-none focus:ring-2 focus:ring-[#F0970A] focus:ring-offset-2"
-          style={{
-            background: hovered ? '#F0970A' : 'transparent',
-            color: hovered ? '#fff' : '#1E4E6D',
-            border: hovered ? '1.5px solid #F0970A' : '1.5px solid #CBD5E1',
-          }}
-          aria-label={`Learn more about ${item.label} - ${item.seoTitle}`}
-        >
-          Learn More →
-        </Link>
       </div>
 
       <motion.div
@@ -312,27 +299,6 @@ function SuiteCard({ item, index }) {
         >
           {item.tagline}
         </p>
-
-        <div className="mt-4 pt-3.5 border-t border-[#F0F2F5] flex justify-center">
-          <Link
-            href={`/products/${item.category.toLowerCase().replace(/\s+/g, '-')}`}
-            className="flex items-center gap-2 text-[13px] font-semibold transition-colors duration-250 focus:outline-none focus:ring-2 focus:ring-[#F0970A] focus:ring-offset-2 rounded-full px-3 py-1"
-            style={{ color: hovered ? '#F0970A' : '#1E4E6D' }}
-            aria-label={`Learn more about ${item.category} - ${item.seoTitle}`}
-          >
-            Learn More
-            <span
-              className="w-6 h-6 rounded-full flex items-center justify-center text-[11px] transition-all duration-250"
-              style={{
-                background: hovered ? '#F0970A' : '#EEF2F7',
-                color: hovered ? '#fff' : '#1E4E6D',
-              }}
-              aria-hidden="true"
-            >
-              →
-            </span>
-          </Link>
-        </div>
       </div>
     </motion.div>
   )
@@ -420,24 +386,6 @@ export default function ModulesSection() {
                 <SchoolCard key={item.id} item={item} index={i} />
               ))}
             </div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.45 }}
-              className="flex justify-center mt-10"
-            >
-              <Link
-                href="/solutions"
-                className="bg-[#F0970A] text-white font-bold px-10 py-3.5 rounded-full text-[14px]
-                  shadow-[0_8px_28px_rgba(240,151,10,0.35)] transition-all duration-250
-                  hover:bg-[#d87f05] hover:scale-105 focus:outline-none focus:ring-2 focus:ring-[#F0970A] focus:ring-offset-2"
-                aria-label="Explore all school management solutions"
-              >
-                Explore All Solutions →
-              </Link>
-            </motion.div>
           </div>
         </section>
 

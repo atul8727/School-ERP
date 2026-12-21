@@ -1,12 +1,11 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import { WHATSAPP_URL } from "../../lib/seo/config";
 
 // ─────────────────────────────────────────────────────────
 
 // ─────────────────────────────────────────────────────────
-const PHONE   = "919236788668"; // Country code + number (without +)
-const MESSAGE = "Hi ConnectSkool, I would like to learn more about your School ERP solutions.";
 const GIF_SRC = "/whatsappoopsticky.gif"; // Place your GIF inside the public folder
 
 const CHAT_MESSAGES = [
@@ -17,7 +16,7 @@ const CHAT_MESSAGES = [
 ];
 // ─────────────────────────────────────────────────────────
 
-const WA_URL = `https://wa.me/${PHONE}?text=${encodeURIComponent(MESSAGE)}`;
+const WA_URL = WHATSAPP_URL;
 
 // WhatsApp SVG icon
 function WaIcon({ size = 24 }) {
